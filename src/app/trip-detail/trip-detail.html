@@ -1,0 +1,17 @@
+<section class="trip-detail">
+  <div id="map"></div>
+
+  @if (allTrips.length > 0) {
+    <div class="details">
+      <h3>Live Fleet Tracking</h3>
+      <ul>
+        @for (t of allTrips; track t.vehicle) {
+          <li>
+            <span class="dot" [style.background]="getColor(t.vehicle)"></span>
+            {{ t.name }} — {{ t.status }} ({{ t.progress }}%)
+          </li>
+        }
+      </ul>
+    </div>
+  }
+</section>

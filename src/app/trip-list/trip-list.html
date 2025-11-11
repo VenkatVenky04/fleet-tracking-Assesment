@@ -1,0 +1,23 @@
+<section class="trip-list">
+  <h2>Trips Overview</h2>
+  <table>
+    <thead>
+      <tr>
+        <th>Trip</th>
+        <th>Vehicle</th>
+        <th>Status</th>
+        <th>Progress</th>
+        <th>Events</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr *ngFor="let trip of trips" (click)="selectTrip.emit(trip)">
+        <td>{{ trip.name }}</td>
+        <td>{{ trip.vehicle }}</td>
+        <td [class]="trip.status.toLowerCase()">{{ trip.status }}</td>
+        <td>{{ trip.progress | number:'1.0-0' }}%</td>
+        <td>{{ trip.eventCount }}</td>
+      </tr>
+    </tbody>
+  </table>
+</section>

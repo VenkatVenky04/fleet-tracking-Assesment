@@ -1,0 +1,10 @@
+<app-header (speedChange)="setSpeed($event)"></app-header>
+
+<app-fleet-summary [summary]="fleetSummary"></app-fleet-summary>
+
+<app-trip-list
+  [trips]="trips"
+  (selectTrip)="selectedTrip = $event">
+</app-trip-list>
+
+<app-trip-detail [allTrips]="trips"></app-trip-detail>

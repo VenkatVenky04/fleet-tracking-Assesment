@@ -1,0 +1,8 @@
+<section class="summary">
+    @for (metric of summaryList; track $index) {
+    <div class="card">
+        <h3>{{ metric.label }}</h3>
+        <p>{{ metric.value }}</p>
+    </div>
+    }
+</section>

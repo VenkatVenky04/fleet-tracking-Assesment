@@ -1,0 +1,12 @@
+<header class="header">
+  <h1>Fleet Tracking Dashboard</h1>
+
+  <div class="controls">
+    <label>Playback Speed:</label>
+    <select [(ngModel)]="speed" (change)="changeSpeed()">
+      <option value="1">1x</option>
+      <option value="5">5x</option>
+      <option value="10">10x</option>
+    </select>
+  </div>
+</header>
